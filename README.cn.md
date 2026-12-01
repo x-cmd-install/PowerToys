@@ -14,11 +14,11 @@ x install PowerToys
 
 ## 代码洞察
 
-合计: **1,218,897** 行代码（覆盖前 5 种语言、共 **5985** 个文件）。
+合计: **1,218,988** 行代码（覆盖前 5 种语言、共 **5984** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| CSharp | 529,123 | 74,363 | 97,859 | 5029 |
+| CSharp | 529,214 | 74,363 | 97,876 | 5028 |
 | C | 306,916 | 2,512 | 7,268 | 20 |
 | Cpp | 167,947 | 15,229 | 25,880 | 619 |
 | Xaml | 44,579 | 1,317 | 1,717 | 316 |
@@ -41,40 +41,40 @@ x install PowerToys
 
 ## 发布
 
-- **最新版本**: `v0.103.3151` (2026-11-06)
-- **最近提交**: 2026-11-27
+- **最新版本**: `v0.102.3290` (2026-12-01)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 141,564 · **Fork**: 8,749 · **开放 issue**: 42,749 · **贡献者**: 707
+- **Star**: 141,632 · **Fork**: 8,748 · **开放 issue**: 42,766 · **贡献者**: 707
 
 ## 累计统计
 
-- **发布数**: 141 · **已合并 PR**: 7541 · **开放 PR**: 234 · **已关闭 issue**: 35762 · **开放 issue**: 6987 · **提交数**: 10083
+- **发布数**: 142 · **已合并 PR**: 7544 · **开放 PR**: 235 · **已关闭 issue**: 35771 · **开放 issue**: 6995 · **提交数**: 10086
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 4 | 80 | 93 | 200 | 243 | 136 |
-| last60d | 2026-10-01 | 6 | 286 | 175 | 472 | 484 | 422 |
-| 90d | 2026-09-01 | 6 | 422 | 201 | 746 | 645 | 591 |
-| last180d | 2026-06-03 | 10 | 817 | 225 | 1627 | 1148 | 1182 |
-| 360d | 2025-12-05 | 17 | 1450 | 232 | 3813 | 2121 | 2078 |
-| last720d | 2024-12-10 | 35 | 2557 | 234 | 8730 | 3601 | 2457 |
+| 30d | 2026-11-01 | 5 | 80 | 93 | 200 | 243 | 141 |
+| last60d | 2026-10-02 | 7 | 285 | 175 | 474 | 488 | 427 |
+| 90d | 2026-09-02 | 7 | 422 | 200 | 733 | 641 | 596 |
+| last180d | 2026-06-04 | 11 | 819 | 226 | 1625 | 1147 | 1187 |
+| 360d | 2025-12-06 | 18 | 1453 | 233 | 3812 | 2127 | 2083 |
+| last720d | 2024-12-11 | 36 | 2556 | 235 | 8730 | 3607 | 2459 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [GroupPolicyObjectFiles-0.102.3101.0.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/GroupPolicyObjectFiles-0.102.3101.0.zip) | 8.9 KiB | `other` |
-| [PowerToysSetup-0.102.3101.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-arm64.exe) | 297.4 MiB | `other` |
-| [PowerToysSetup-0.102.3101.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-x64.exe) | 309.0 MiB | `other` |
-| [PowerToysUserSetup-0.102.3101.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-arm64.exe) | 297.4 MiB | `other` |
-| [PowerToysUserSetup-0.102.3101.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe) | 308.9 MiB | `other` |
-| [symbols-arm64.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/symbols-arm64.zip) | 420.4 MiB | `other` |
-| [symbols-x64.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/symbols-x64.zip) | 429.4 MiB | `other` |
+| [GroupPolicyObjectFiles-0.102.3290.0.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/GroupPolicyObjectFiles-0.102.3290.0.zip) | 8.9 KiB | `other` |
+| [PowerToysSetup-0.102.3290.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe) | 280.6 MiB | `other` |
+| [PowerToysSetup-0.102.3290.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe) | 290.2 MiB | `other` |
+| [PowerToysUserSetup-0.102.3290.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-arm64.exe) | 280.6 MiB | `other` |
+| [PowerToysUserSetup-0.102.3290.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe) | 290.1 MiB | `other` |
+| [symbols-arm64.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/symbols-arm64.zip) | 581.5 MiB | `other` |
+| [symbols-x64.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/symbols-x64.zip) | 593.9 MiB | `other` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ PowerToys 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:31:06Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:22:49Z._

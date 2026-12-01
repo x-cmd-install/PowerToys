@@ -14,11 +14,11 @@ x install PowerToys
 
 ## Code insight
 
-Total: **1,218,897** lines of code across **5985** files in the top 5 languages.
+Total: **1,218,988** lines of code across **5984** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CSharp | 529,123 | 74,363 | 97,859 | 5029 |
+| CSharp | 529,214 | 74,363 | 97,876 | 5028 |
 | C | 306,916 | 2,512 | 7,268 | 20 |
 | Cpp | 167,947 | 15,229 | 25,880 | 619 |
 | Xaml | 44,579 | 1,317 | 1,717 | 316 |
@@ -41,40 +41,40 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.103.3151` (2026-11-06)
-- **Last commit**: 2026-11-27
+- **Latest**: `v0.102.3290` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 141,564 · **Forks**: 8,749 · **Open issues**: 42,749 · **Contributors**: 707
+- **Stars**: 141,632 · **Forks**: 8,748 · **Open issues**: 42,766 · **Contributors**: 707
 
 ## Totals (cumulative)
 
-- **Releases**: 141 · **Merged PRs**: 7541 · **Open PRs**: 234 · **Closed issues**: 35762 · **Open issues**: 6987 · **Commits**: 10083
+- **Releases**: 142 · **Merged PRs**: 7544 · **Open PRs**: 235 · **Closed issues**: 35771 · **Open issues**: 6995 · **Commits**: 10086
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 4 | 80 | 93 | 200 | 243 | 136 |
-| last60d | 2026-10-01 | 6 | 286 | 175 | 472 | 484 | 422 |
-| 90d | 2026-09-01 | 6 | 422 | 201 | 746 | 645 | 591 |
-| last180d | 2026-06-03 | 10 | 817 | 225 | 1627 | 1148 | 1182 |
-| 360d | 2025-12-05 | 17 | 1450 | 232 | 3813 | 2121 | 2078 |
-| last720d | 2024-12-10 | 35 | 2557 | 234 | 8730 | 3601 | 2457 |
+| 30d | 2026-11-01 | 5 | 80 | 93 | 200 | 243 | 141 |
+| last60d | 2026-10-02 | 7 | 285 | 175 | 474 | 488 | 427 |
+| 90d | 2026-09-02 | 7 | 422 | 200 | 733 | 641 | 596 |
+| last180d | 2026-06-04 | 11 | 819 | 226 | 1625 | 1147 | 1187 |
+| 360d | 2025-12-06 | 18 | 1453 | 233 | 3812 | 2127 | 2083 |
+| last720d | 2024-12-11 | 36 | 2556 | 235 | 8730 | 3607 | 2459 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [GroupPolicyObjectFiles-0.102.3101.0.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/GroupPolicyObjectFiles-0.102.3101.0.zip) | 8.9 KiB | `other` |
-| [PowerToysSetup-0.102.3101.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-arm64.exe) | 297.4 MiB | `other` |
-| [PowerToysSetup-0.102.3101.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-x64.exe) | 309.0 MiB | `other` |
-| [PowerToysUserSetup-0.102.3101.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-arm64.exe) | 297.4 MiB | `other` |
-| [PowerToysUserSetup-0.102.3101.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe) | 308.9 MiB | `other` |
-| [symbols-arm64.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/symbols-arm64.zip) | 420.4 MiB | `other` |
-| [symbols-x64.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/symbols-x64.zip) | 429.4 MiB | `other` |
+| [GroupPolicyObjectFiles-0.102.3290.0.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/GroupPolicyObjectFiles-0.102.3290.0.zip) | 8.9 KiB | `other` |
+| [PowerToysSetup-0.102.3290.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe) | 280.6 MiB | `other` |
+| [PowerToysSetup-0.102.3290.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe) | 290.2 MiB | `other` |
+| [PowerToysUserSetup-0.102.3290.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-arm64.exe) | 280.6 MiB | `other` |
+| [PowerToysUserSetup-0.102.3290.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe) | 290.1 MiB | `other` |
+| [symbols-arm64.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/symbols-arm64.zip) | 581.5 MiB | `other` |
+| [symbols-x64.zip](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/symbols-x64.zip) | 593.9 MiB | `other` |
 
 ## Improve this data
 
@@ -85,4 +85,4 @@ Install metadata for PowerToys lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:31:04Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:22:48Z._
