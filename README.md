@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 141,789 · **Forks**: 8,769 · **Open issues**: 42,821 · **Contributors**: 710
+- **Stars**: 141,828 · **Forks**: 8,776 · **Open issues**: 42,829 · **Contributors**: 710
 
 ## Totals (cumulative)
 
-- **Releases**: 142 · **Merged PRs**: 7575 · **Open PRs**: 225 · **Closed issues**: 35893 · **Open issues**: 6928 · **Commits**: 10115
+- **Releases**: 142 · **Merged PRs**: 7575 · **Open PRs**: 225 · **Closed issues**: 35895 · **Open issues**: 6934 · **Commits**: 10115
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 5 | 87 | 91 | 172 | 233 | 185 |
-| last60d | 2026-10-06 | 7 | 296 | 171 | 478 | 477 | 471 |
-| 90d | 2026-09-06 | 7 | 436 | 200 | 742 | 630 | 640 |
-| last180d | 2026-06-08 | 11 | 840 | 219 | 1656 | 1118 | 1231 |
-| 360d | 2025-12-10 | 18 | 1471 | 224 | 3839 | 2092 | 2127 |
-| last720d | 2024-12-15 | 36 | 2580 | 225 | 8794 | 3559 | 2480 |
+| 30d | 2026-11-06 | 5 | 84 | 91 | 169 | 231 | 151 |
+| last60d | 2026-10-07 | 7 | 278 | 169 | 469 | 472 | 399 |
+| 90d | 2026-09-07 | 7 | 432 | 199 | 736 | 631 | 600 |
+| last180d | 2026-06-09 | 11 | 833 | 219 | 1650 | 1121 | 1209 |
+| 360d | 2025-12-11 | 18 | 1467 | 224 | 3822 | 2096 | 2107 |
+| last720d | 2024-12-16 | 36 | 2579 | 225 | 8782 | 3565 | 2480 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for PowerToys lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:24:11Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:08:38Z._
