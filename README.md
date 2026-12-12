@@ -14,11 +14,11 @@ x install PowerToys
 
 ## Code insight
 
-Total: **1,251,606** lines of code across **6095** files in the top 5 languages.
+Total: **1,253,599** lines of code across **6096** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CSharp | 551,296 | 75,898 | 101,077 | 5124 |
+| CSharp | 553,183 | 75,921 | 101,341 | 5125 |
 | C | 306,916 | 2,512 | 7,268 | 20 |
 | Cpp | 175,597 | 15,391 | 26,872 | 633 |
 | Xaml | 44,722 | 1,330 | 1,706 | 317 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 142,100 · **Forks**: 8,801 · **Open issues**: 42,921 · **Contributors**: 711
+- **Stars**: 142,151 · **Forks**: 8,780 · **Open issues**: 42,937 · **Contributors**: 711
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 7625 · **Open PRs**: 224 · **Closed issues**: 36189 · **Open issues**: 6732 · **Commits**: 10165
+- **Releases**: 143 · **Merged PRs**: 7632 · **Open PRs**: 234 · **Closed issues**: 36195 · **Open issues**: 6742 · **Commits**: 10172
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 119 | 84 | 165 | 245 | 229 |
-| last60d | 2026-10-12 | 8 | 298 | 158 | 477 | 483 | 477 |
-| 90d | 2026-09-12 | 8 | 451 | 193 | 760 | 644 | 678 |
-| last180d | 2026-06-14 | 11 | 858 | 218 | 1618 | 1078 | 1287 |
-| 360d | 2025-12-16 | 19 | 1501 | 223 | 3896 | 2047 | 2185 |
-| last720d | 2024-12-21 | 35 | 2616 | 224 | 8867 | 3457 | 2518 |
+| 30d | 2026-11-12 | 3 | 117 | 93 | 163 | 252 | 240 |
+| last60d | 2026-10-13 | 8 | 271 | 168 | 477 | 492 | 488 |
+| 90d | 2026-09-13 | 8 | 457 | 203 | 760 | 653 | 689 |
+| last180d | 2026-06-15 | 11 | 856 | 228 | 1610 | 1079 | 1298 |
+| 360d | 2025-12-17 | 19 | 1506 | 233 | 3889 | 2057 | 2196 |
+| last720d | 2024-12-22 | 35 | 2621 | 234 | 8863 | 3463 | 2524 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for PowerToys lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:07:12Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:23:07Z._
