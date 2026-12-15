@@ -14,13 +14,13 @@ x install PowerToys
 
 ## Code insight
 
-Total: **1,255,183** lines of code across **6101** files in the top 5 languages.
+Total: **1,256,495** lines of code across **6105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CSharp | 554,706 | 75,947 | 101,605 | 5131 |
+| CSharp | 555,784 | 75,988 | 101,778 | 5135 |
 | C | 306,916 | 2,512 | 7,268 | 20 |
-| Cpp | 175,691 | 15,396 | 26,881 | 633 |
+| Cpp | 175,906 | 15,296 | 26,863 | 633 |
 | Xaml | 44,687 | 1,330 | 1,705 | 316 |
 | CppHeader | 37,765 | 610 | 7,876 | 1 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.103.3481` (2026-12-01)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 142,249 · **Forks**: 8,791 · **Open issues**: 42,966 · **Contributors**: 712
+- **Stars**: 142,341 · **Forks**: 8,776 · **Open issues**: 42,980 · **Contributors**: 713
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 7635 · **Open PRs**: 239 · **Closed issues**: 36537 · **Open issues**: 6429 · **Commits**: 10175
+- **Releases**: 144 · **Merged PRs**: 7646 · **Open PRs**: 265 · **Closed issues**: 36625 · **Open issues**: 6355 · **Commits**: 10186
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 110 | 94 | 180 | 236 | 207 |
-| last60d | 2026-10-15 | 9 | 251 | 173 | 491 | 467 | 414 |
-| 90d | 2026-09-15 | 9 | 458 | 208 | 792 | 622 | 669 |
-| last180d | 2026-06-17 | 12 | 853 | 233 | 1673 | 1011 | 1247 |
-| 360d | 2025-12-19 | 20 | 1505 | 238 | 4005 | 1941 | 2185 |
-| last720d | 2024-12-24 | 36 | 2622 | 239 | 9032 | 3290 | 2526 |
+| 30d | 2026-11-15 | 3 | 119 | 120 | 181 | 238 | 223 |
+| last60d | 2026-10-16 | 9 | 254 | 196 | 500 | 464 | 430 |
+| 90d | 2026-09-16 | 9 | 466 | 233 | 793 | 620 | 685 |
+| last180d | 2026-06-18 | 12 | 856 | 259 | 1683 | 998 | 1263 |
+| 360d | 2025-12-20 | 20 | 1516 | 264 | 4041 | 1911 | 2201 |
+| last720d | 2024-12-25 | 36 | 2629 | 265 | 9083 | 3242 | 2536 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for PowerToys lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:46:31Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:54:24Z._
