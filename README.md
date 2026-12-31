@@ -41,28 +41,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.103.3622` (2026-12-29)
-- **Last commit**: 2026-12-30
+- **Latest**: `v0.104.3631` (2026-12-29)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 143,244 · **Forks**: 8,811 · **Open issues**: 43,180 · **Contributors**: 725
+- **Stars**: 143,325 · **Forks**: 8,813 · **Open issues**: 43,190 · **Contributors**: 725
 
 ## Totals (cumulative)
 
-- **Releases**: 146 · **Merged PRs**: 7727 · **Open PRs**: 325 · **Closed issues**: 37141 · **Open issues**: 6039 · **Commits**: 10267
+- **Releases**: 147 · **Merged PRs**: 7728 · **Open PRs**: 330 · **Closed issues**: 37145 · **Open issues**: 6045 · **Commits**: 10268
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 8 | 153 | 164 | 204 | 232 | 257 |
-| last60d | 2026-10-31 | 9 | 258 | 218 | 470 | 412 | 444 |
-| 90d | 2026-10-01 | 11 | 471 | 284 | 795 | 600 | 730 |
-| last180d | 2026-07-03 | 12 | 858 | 320 | 1695 | 921 | 1274 |
-| 360d | 2026-01-04 | 22 | 1584 | 325 | 4178 | 1853 | 2308 |
-| last720d | 2025-01-09 | 38 | 2692 | 325 | 9283 | 3061 | 2601 |
+| 30d | 2026-12-01 | 9 | 150 | 166 | 206 | 227 | 259 |
+| last60d | 2026-11-01 | 10 | 256 | 222 | 465 | 409 | 446 |
+| 90d | 2026-10-02 | 12 | 468 | 288 | 792 | 601 | 732 |
+| last180d | 2026-07-04 | 13 | 859 | 325 | 1692 | 924 | 1276 |
+| 360d | 2026-01-05 | 23 | 1577 | 330 | 4168 | 1856 | 2310 |
+| last720d | 2025-01-10 | 39 | 2692 | 330 | 9267 | 3058 | 2600 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for PowerToys lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:10:30Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:12:42Z._
