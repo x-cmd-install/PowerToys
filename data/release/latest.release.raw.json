@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 9005,
       "digest": "sha256:b6fcb2551febe0ea6f407c9e3f1d6eb8f611725f832f960a8fe4416a124a2075",
-      "download_count": 526,
+      "download_count": 613,
       "created_at": "2026-12-29T06:48:13Z",
       "updated_at": "2026-12-29T06:48:14Z",
       "browser_download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/GroupPolicyObjectFiles-0.103.3622.0.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 309389624,
       "digest": "sha256:0d55902a84f15bbc375022b8de6170e762b85744fd3b71d2c2f8493b8b86b5fc",
-      "download_count": 5889,
+      "download_count": 6694,
       "created_at": "2026-12-29T06:48:13Z",
       "updated_at": "2026-12-29T06:49:44Z",
       "browser_download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-arm64.exe"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 315723880,
       "digest": "sha256:85fd478a7bfe3aa88106881a099eb59895242035dcba013c0167475cf556b8f7",
-      "download_count": 312185,
+      "download_count": 374315,
       "created_at": "2026-12-29T06:48:13Z",
       "updated_at": "2026-12-29T06:50:05Z",
       "browser_download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-x64.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 309351624,
       "digest": "sha256:88f250ccc2780e9ad062ad4d1bc37f8ec08d1e550df14f40f0a4fd58102b8ebd",
-      "download_count": 30775,
+      "download_count": 35772,
       "created_at": "2026-12-29T06:48:13Z",
       "updated_at": "2026-12-29T06:49:35Z",
       "browser_download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-arm64.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 315682184,
       "digest": "sha256:f401c5fbe76ad0cae0245748773b60f38c0018b258909e068b7bae5064afe3d8",
-      "download_count": 479727,
+      "download_count": 596709,
       "created_at": "2026-12-29T06:48:13Z",
       "updated_at": "2026-12-29T06:49:44Z",
       "browser_download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 401946170,
       "digest": "sha256:ea2be0d89ef2bbfd099781aa479130ce040c694bf4d32c1382abb099fd74fe31",
-      "download_count": 210,
+      "download_count": 224,
       "created_at": "2026-12-29T06:49:36Z",
       "updated_at": "2026-12-29T06:50:09Z",
       "browser_download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/symbols-arm64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 408800794,
       "digest": "sha256:35831501f0cfd8ce09f91424bf08e458555a362bf11d82bfe07fd59000bbff99",
-      "download_count": 515,
+      "download_count": 605,
       "created_at": "2026-12-29T06:48:16Z",
       "updated_at": "2026-12-29T06:50:12Z",
       "browser_download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/symbols-x64.zip"
@@ -294,13 +294,13 @@
   "body": "This hotfix release resolves Mouse Without Borders crashes, localized service-account detection, and NTFS junction IPC failures, and disables PowerDisplay refresh-rate control by default. See the [v0.103.3551 release notes](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551) for the full list of changes in PowerToys v0.103.\r\n\r\n## Installer Hashes\r\n\r\n| Description | Filename | sha256 hash |\r\n| --- | --- | --- |\r\n| Per user - x64 | [PowerToysUserSetup-0.103.3622.0-x64.exe][ptUserX64] | `F401C5FBE76AD0CAE0245748773B60F38C0018B258909E068B7BAE5064AFE3D8` |\r\n| Per user - ARM64 | [PowerToysUserSetup-0.103.3622.0-arm64.exe][ptUserArm64] | `88F250CCC2780E9AD062AD4D1BC37F8EC08D1E550DF14F40F0A4FD58102B8EBD` |\r\n| Machine wide - x64 | [PowerToysSetup-0.103.3622.0-x64.exe][ptMachineX64] | `85FD478A7BFE3AA88106881A099EB59895242035DCBA013C0167475CF556B8F7` |\r\n| Machine wide - ARM64 | [PowerToysSetup-0.103.3622.0-arm64.exe][ptMachineArm64] | `0D55902A84F15BBC375022B8DE6170E762B85744FD3B71D2C2F8493B8B86B5FC` |\r\n\r\n## Highlights\r\n\r\n### Mouse Without Borders\r\n\r\n- Fixes unhandled `COMException` and `UnauthorizedAccessException` crashes in `InputInjector` during startup and mouse movement by falling back to `SendInput`, preventing repeated TCP disconnect/reconnect loops, in [#51392](https://github.com/microsoft/PowerToys/pull/51392). Thanks, [@wandugu](https://github.com/wandugu)!\r\n- Resolves canonical target paths during named-pipe peer verification so Mouse Without Borders clipboard sharing and Settings IPC continue working when PowerToys or user profile directories reside under NTFS junctions or symlinks, in [#53114](https://github.com/microsoft/PowerToys/pull/53114).\r\n- Identifies the LocalSystem account using its well-known SID instead of the localized English `\"system\"` string, fixing service-mode launch and user resolution on non-English Windows installations, in [#53164](https://github.com/microsoft/PowerToys/pull/53164).\r\n\r\n### PowerDisplay\r\n\r\n- Disables refresh-rate control by default for newly discovered monitors and existing configurations without an explicit preference, while preserving explicit user opt-ins, in [#53035](https://github.com/microsoft/PowerToys/pull/53035).\r\n\r\n### Development\r\n\r\n- Hardens Mouse Without Borders Windows 11 Sandbox CI setup timeouts and idle-stub cleanup, in [#53206](https://github.com/microsoft/PowerToys/pull/53206).\r\n\r\n[ptUserX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe\r\n[ptUserArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-arm64.exe\r\n[ptMachineX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-x64.exe\r\n[ptMachineArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-arm64.exe\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/microsoft/PowerToys/releases/501980361/reactions",
-    "total_count": 23,
+    "total_count": 24,
     "+1": 13,
     "-1": 0,
     "laugh": 0,
     "hooray": 4,
     "confused": 0,
-    "heart": 5,
+    "heart": 6,
     "rocket": 1,
     "eyes": 0
   }
