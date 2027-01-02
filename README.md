@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.104.3631` (2026-12-29)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 143,368 · **Forks**: 8,817 · **Open issues**: 43,202 · **Contributors**: 725
+- **Stars**: 143,434 · **Forks**: 8,820 · **Open issues**: 43,220 · **Contributors**: 725
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 7730 · **Open PRs**: 336 · **Closed issues**: 37152 · **Open issues**: 6050 · **Commits**: 10270
+- **Releases**: 147 · **Merged PRs**: 7732 · **Open PRs**: 351 · **Closed issues**: 37155 · **Open issues**: 6065 · **Commits**: 10272
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 8 | 145 | 165 | 204 | 227 | 262 |
-| last60d | 2026-11-02 | 10 | 252 | 228 | 451 | 406 | 449 |
-| 90d | 2026-10-03 | 12 | 468 | 291 | 789 | 602 | 735 |
-| last180d | 2026-07-05 | 13 | 859 | 331 | 1692 | 926 | 1279 |
-| 360d | 2026-01-06 | 23 | 1575 | 336 | 4167 | 1859 | 2313 |
-| last720d | 2025-01-11 | 39 | 2694 | 336 | 9265 | 3059 | 2600 |
+| 30d | 2026-12-03 | 8 | 138 | 179 | 197 | 237 | 264 |
+| last60d | 2026-11-03 | 10 | 250 | 241 | 436 | 414 | 451 |
+| 90d | 2026-10-04 | 12 | 466 | 306 | 784 | 613 | 737 |
+| last180d | 2026-07-06 | 13 | 856 | 346 | 1682 | 936 | 1281 |
+| 360d | 2026-01-07 | 23 | 1570 | 351 | 4156 | 1871 | 2315 |
+| last720d | 2025-01-12 | 39 | 2696 | 351 | 9253 | 3073 | 2602 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for PowerToys lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:48:28Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:08:53Z._
